@@ -12,6 +12,17 @@
 
 This repository only hosts the app's download files. The source code is private.
 
+### What it does
+
+- **People:** the name, where you met and what you agreed, the moment you see someone.
+- **Conversations:** written down and summarized; plans go to your calendar.
+- **Things and places:** where you left your keys; "what place is this?".
+- **Music:** ask "what song is this?" and get the name and synced lyrics.
+- **Reading:** point at a QR code, menu, page or PDF.
+- **Captions and translation:** for whoever hears with difficulty, and for other languages.
+
+Phone: everything by touch. Rokid Glasses: everything by the temple. Details: [vc.alema.io/ajuda](https://vc.alema.io/ajuda/).
+
 ### How to get it
 
 1. Request an invite at **[vc.alema.io/en](https://vc.alema.io/en)**. It's a closed, free beta, and every request is approved by hand.
@@ -35,6 +46,17 @@ Made by [Alema](https://alema.io), São Paulo.
 **Você reconhece o rosto, mas o nome não vem.** O VisualContext lembra por você: quem é a pessoa, de onde vocês se conhecem e o que ficou combinado da última vez. Funciona no celular Android; nos óculos Rokid, aparece direto na lente.
 
 Este repositório só guarda os arquivos para baixar o app. O código é fechado.
+
+### O que faz
+
+- **Pessoas:** o nome, onde se conheceram e o que combinaram, na hora em que você vê alguém.
+- **Conversas:** escritas e resumidas; os combinados vão para a agenda.
+- **Coisas e lugares:** onde ficaram as chaves; "que lugar é esse?".
+- **Música:** pergunte "que música é essa?" e veja o nome e a letra sincronizada.
+- **Leitura:** aponte para um QR code, cardápio, página ou PDF.
+- **Legenda e tradução:** para quem ouve com dificuldade e para outras línguas.
+
+No celular, tudo por toque. Nos óculos Rokid, tudo pela haste. Detalhes: [vc.alema.io/ajuda](https://vc.alema.io/ajuda/).
 
 ### Como conseguir
 
